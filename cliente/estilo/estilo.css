@@ -1,0 +1,23 @@
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --muted:#94a3b8;
+  --accent:#7c3aed;
+  --glass: rgba(255,255,255,0.03);
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;color:#e6eef8;background:linear-gradient(180deg,var(--bg),#071029);}
+  .container{max-width:980px;margin:32px auto;padding:20px}
+  .header{text-align:center;margin-bottom:18px}
+  .header h1{margin:6px 0;font-size:28px}
+  .subtitle{color:var(--muted);margin:0}
+  .card{background:linear-gradient(180deg,var(--card),#071127);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6);margin-bottom:16px}
+  .form{display:grid;gap:10px}
+  .form label{display:flex;flex-direction:column;color:var(--muted);font-size:14px}
+  input[type=text],input[type=email],textarea{margin-top:6px;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:var(--glass);color:#e6eef8}
+  .btn{margin-top:6px;padding:10px 12px;border-radius:10px;border:0;background:linear-gradient(90deg,var(--accent),#4c1d95);color:white;font-weight:600;cursor:pointer}
+  .btn:hover{opacity:0.95}
+  .list{list-style:none;padding:0;margin:0}
+  .list li{padding:10px;border-radius:8px;background:rgba(255,255,255,0.02);margin-bottom:8px}
+  .footer{text-align:center;color:var(--muted);margin-top:8px;font-size:13px}
+  @media(min-width:720px){.form{grid-template-columns:1fr 1fr}.form label:nth-child(2){grid-column:2}}

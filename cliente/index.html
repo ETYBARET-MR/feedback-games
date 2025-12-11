@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Painel de Feedback - White Label Games</title>
+<link rel="stylesheet" href="./estilo/estilo.css" />
+</head>
+<body>
+<main class="container">
+<header class="header">
+<h1>Painel de Feedback</h1>
+<p class="subtitle">White Label Games — envie comentários sobre jogos</p>
+</header>
+
+
+<section class="card">
+<h2>Cadastrar Usuário</h2>
+<form id="form-cadastro" class="form">
+<label>Nome
+<input type="text" name="nome" required />
+</label>
+<label>E‑mail
+<input type="email" name="email" required />
+</label>
+<button type="submit" class="btn">Cadastrar</button>
+</form>
+</section>
+
+
+<section class="card">
+<h2>Enviar Feedback</h2>
+<form id="form-feedback" class="form">
+<label>Jogo
+<input type="text" name="jogo" required />
+</label>
+<label>Comentário
+<textarea name="comentario" rows="4" required></textarea>
+</label>
+<button type="submit" class="btn">Enviar Feedback</button>
+</form>
+</section>
+
+
+<section class="card">
+<h2>Feedbacks Recentes</h2>
+<ul id="feedbacks" class="list"></ul>
+</section>
+
+
+<footer class="footer">© 2025 White Label Games™</footer>
+</main>
+
+
+<script src="./scripts.js"></script>
+</body>
+</html>
